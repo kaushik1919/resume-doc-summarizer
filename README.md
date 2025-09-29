@@ -470,8 +470,6 @@ For questions, issues, or contributions, please:
 
 1. Check existing [GitHub Issues](../../issues)
 2. Create a new issue with detailed description
-3. Join our community discussions
-4. Contact the development team
 
 ---
 
