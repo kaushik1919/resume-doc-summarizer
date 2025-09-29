@@ -1,0 +1,68 @@
+MIT License
+
+Copyright (c) 2024 Resume Summarizer Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Third-Party Licenses
+
+This project includes or depends on the following third-party software:
+
+### Hugging Face Transformers
+- License: Apache License 2.0
+- Copyright: Hugging Face, Inc.
+- Website: https://github.com/huggingface/transformers
+
+### Flask
+- License: BSD-3-Clause License
+- Copyright: 2010 Pallets
+- Website: https://github.com/pallets/flask
+
+### PyTorch
+- License: BSD-style License
+- Copyright: Facebook, Inc. and its affiliates
+- Website: https://github.com/pytorch/pytorch
+
+### PyPDF2
+- License: BSD-3-Clause License
+- Copyright: Mathieu Fenniak
+- Website: https://github.com/py-pdf/PyPDF2
+
+### pdfplumber
+- License: MIT License
+- Copyright: Jeremy Singer-Vine
+- Website: https://github.com/jsvine/pdfplumber
+
+### NLTK (Natural Language Toolkit)
+- License: Apache License 2.0
+- Copyright: NLTK Project
+- Website: https://github.com/nltk/nltk
+
+### scikit-learn
+- License: BSD-3-Clause License
+- Copyright: The scikit-learn developers
+- Website: https://github.com/scikit-learn/scikit-learn
+
+### NumPy
+- License: BSD-3-Clause License
+- Copyright: The NumPy developers
+- Website: https://github.com/numpy/numpy
+
+For the complete text of these licenses, please refer to the respective 
+project repositories or the LICENSE files included with the dependencies.

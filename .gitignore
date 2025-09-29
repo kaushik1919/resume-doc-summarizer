@@ -1,0 +1,160 @@
+# Git ignore file for Resume Summarizer project
+# Excludes temporary files, build artifacts, and sensitive data
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Logs
+logs/
+*.log
+log/
+
+# Temporary Files
+temp/
+tmp/
+*.tmp
+
+# Uploads and User Data
+uploads/*
+!uploads/.gitkeep
+
+# Model Cache
+models/*
+!models/.gitkeep
+.transformers_cache/
+.cache/
+
+# Test Coverage
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Type Checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Security
+.secrets.baseline
+security-report.json
+
+# Documentation Build
+docs/_build/
+docs/build/
+site/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Database
+*.db
+*.sqlite3
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Backup Files
+*.bak
+*.backup
+*.orig
+
+# Archive Files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
+
+# Profile Data
+*.prof
+profile_output.prof
+
+# Node.js (if using for frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Package Files
+*.deb
+*.rpm
+
+# Certificate Files
+*.pem
+*.key
+*.crt
+ssl/
+
+# Configuration Files (may contain sensitive data)
+config/local.py
+config/production.py
+nginx.conf
+prometheus.yml
+
+# Custom
+sample_data/
+test_files/
+experiments/
+
+# Keep directory structure but ignore contents
+uploads/.gitkeep
+models/.gitkeep
+logs/.gitkeep
